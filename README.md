@@ -15,6 +15,7 @@ Las partidas guardadas y los ajustes no se tocan. Cada actualización está firm
 - **Port para PC:** [z3xox/Tenkaichi3Decomp](https://github.com/z3xox/Tenkaichi3Decomp).
 - **Accesibilidad con lector de pantalla:** [piapenia/Tenkaichi3Decompa11y](https://github.com/piapenia/Tenkaichi3Decompa11y).
 - **Personajes añadidos sin reemplazar a otros:** [Gooodak/bt3-port-etendu](https://github.com/Gooodak/bt3-port-etendu).
+- **Códec de voz del chat:** [Opus](https://opus-codec.org), con licencia BSD, incluida en el código fuente.
 - Gracias a los autores de los mods de personajes incluidos en la ISO.
 
 Es un proyecto de aficionados, gratuito y sin relación con los dueños de Dragon Ball ni con las personas de esta lista.
